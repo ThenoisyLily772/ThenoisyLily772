@@ -1,16 +1,19 @@
-## Hi there 👋
+# G'day mate 🦘
 
-<!--
-**ThenoisyLily772/ThenoisyLily772** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **ThenoisyLily772**, a full-stack tinkerer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on personal side projects
+- ⚡ Fun fact: I write code while drinking coffee
+- 🐛 Bug hunter by night
+- 🤔 Exploring new technologies
+- 🎯 Goal: ship something useful every week
+
+## Tech
+
+`Spring` `Kotlin` `SolidJS` `Laravel` `Vue` `Elixir`
+
+---
+
+_Current typescript dev._
